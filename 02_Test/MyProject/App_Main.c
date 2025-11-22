@@ -1,0 +1,18 @@
+//gcc -o App_Main App_Main.c myList.c 
+//.\App_Main.exe 
+
+#include <stdio.h>
+#include "myList.h"
+
+
+
+int main() {
+    
+    printf("Hello World\n");
+    //数组类型FIFO队列测试
+    // testArrList();
+    testFIFO();
+    
+    
+    return 0;
+}

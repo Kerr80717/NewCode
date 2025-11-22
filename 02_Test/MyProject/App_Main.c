@@ -12,6 +12,7 @@ int main() {
     //数组类型FIFO队列测试
     // testArrList();
     testFIFO();
+    //add 测试
     
     
     return 0;

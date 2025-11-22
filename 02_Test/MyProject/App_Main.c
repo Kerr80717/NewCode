@@ -7,7 +7,7 @@
 
 
 int main() {
-    
+    //717 Write message
     printf("Hello World\n");
     //数组类型FIFO队列测试
     // testArrList();

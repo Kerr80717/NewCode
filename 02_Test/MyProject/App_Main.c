@@ -12,10 +12,10 @@ int main() {
     // testArrList();
     testFIFO();
     //add ²âÊÔ
-    //980 write data
+    //717 write message 01
     //980 write message 02
     //717 write message 03
-    
+    //717 write message 04
     
     return 0;
 }

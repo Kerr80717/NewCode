@@ -13,6 +13,7 @@ int main() {
     testFIFO();
     //add ²âÊÔ
     //980 write message
+    //980 write message 02
     
     
     return 0;
